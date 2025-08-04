@@ -1,0 +1,6 @@
+@MasterTrackAPI_HostAddress = http://localhost:5078
+
+GET {{MasterTrackAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
